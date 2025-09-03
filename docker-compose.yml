@@ -1,10 +1,9 @@
-version: '3'
-
 services:
   app:
     image: weseek/growi:7
     ports:
-      - 127.0.0.1:3000:3000    # localhost only by default
+    #   - 127.0.0.1:3000:3000    # localhost only by default
+      - 3000:3000    # 上記を残すとdocker-compose.override.yamlの記述と衝突するためコメントアウト
     links:
       - mongo:mongo
       - elasticsearch:elasticsearch
